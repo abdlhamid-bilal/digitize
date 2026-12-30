@@ -74,3 +74,7 @@ Tests with real AI run only if `test-ai.json` contains `AI_URL` and `AI_CODE` of
 ## Status
 
 Android only. The iOS project exists but is not finished. All letters in the tests and screenshots are made up.
+
+## License
+
+Free to use, and the source is open to read. Redistribution and reuse of the code need permission, see [LICENSE](LICENSE).

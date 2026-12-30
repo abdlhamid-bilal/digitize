@@ -1,0 +1,22 @@
+Digitize License
+
+Copyright (c) 2026 Abdlhamid Bilal. All rights reserved except as granted below.
+
+You may, free of charge:
+
+1. read and study the source code in this repository;
+2. install and use the app and the optional server, for yourself or your
+   organization, including building them from this source with your own
+   configuration (such as your own Google client ID).
+
+You may not, without written permission from the copyright holder:
+
+1. redistribute, publish, sell or sublicense the app, the server or the source
+   code, whether modified or unmodified;
+2. use the source code or parts of it in other software.
+
+Third-party components keep their own licenses.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, TO THE EXTENT PERMITTED BY LAW. TO THE SAME EXTENT, THE COPYRIGHT
+HOLDER IS NOT LIABLE FOR ANY DAMAGES ARISING FROM THE USE OF THE SOFTWARE.
