@@ -1,0 +1,46 @@
+{
+  "intro": "Du brauchst etwa 30 Minuten und einen Computer. Die Befehle musst du nicht verstehen, nur kopieren und einfügen.",
+  "alternative": "Zu aufwendig? Es geht auch ohne Server: Wähle in den Einstellungen bei KI einfach Claude, Gemini oder OpenAI und füge einen API-Schlüssel von dort ein. Abgerechnet wird dann nach Verbrauch.",
+  "steps": [
+    {
+      "title": "Das brauchst du",
+      "text": "• Ein Claude-Konto mit Abo (Pro oder Max). Es liest deine Briefe.\n• Einen kleinen Linux-Server, der immer läuft. Kostet meist ein paar Euro im Monat.\n• Eine eigene Domain, z. B. beispiel.de. Kostet meist 5 bis 15 Euro im Jahr."
+    },
+    {
+      "title": "Server mieten",
+      "text": "Miete bei einem Anbieter wie Hetzner, Netcup oder IONOS einen „Cloud-Server“ oder „VPS“. Die kleinste Größe mit 2 GB Arbeitsspeicher reicht.\n\nWähle als Betriebssystem Ubuntu 24.04. Vergib ein Passwort oder lass dir eines schicken.\n\nNotiere dir danach die IP-Adresse des Servers. Sie sieht so aus: 203.0.113.25"
+    },
+    {
+      "title": "Domain auf den Server zeigen lassen",
+      "text": "Melde dich dort an, wo du deine Domain gekauft hast, und öffne die DNS-Einstellungen. Lege einen neuen Eintrag an:\n\n• Typ: A\n• Name: ki\n• Wert: die IP-Adresse deines Servers\n\nDeine Adresse heißt dann ki.beispiel.de, mit deiner eigenen Domain. Bis der Eintrag überall gilt, dauert es ein paar Minuten, selten bis zu einem Tag."
+    },
+    {
+      "title": "Mit dem Server verbinden",
+      "text": "Öffne am Computer das Programm „Terminal“ (Mac, Linux) oder „PowerShell“ (Windows). Gib diesen Befehl mit der IP-Adresse deines Servers ein und drücke Enter:",
+      "code": "ssh root@203.0.113.25",
+      "after": "Bei der Frage „Are you sure …?“ tippst du yes. Dann gibst du das Passwort des Servers ein. Beim Tippen siehst du nichts, das ist normal."
+    },
+    {
+      "title": "Einrichtung starten",
+      "text": "Tippe hier auf Kopieren und schick dir den Befehl an deinen Computer, z. B. als E-Mail an dich selbst. Er ist sehr lang, weil die ganze Einrichtung darin steckt.",
+      "code": "{command}",
+      "after": "Kopiere ihn dort vollständig, füge ihn in das Fenster aus Schritt 4 ein und drücke Enter.\n\nDas Skript fragt nach deiner Domain. Gib die Adresse aus Schritt 3 ein, z. B. ki.beispiel.de. Alles Weitere installiert es selbst."
+    },
+    {
+      "title": "Bei Claude anmelden",
+      "text": "Nach kurzer Zeit erscheint ein langer Link. Öffne ihn im Browser und melde dich mit deinem Claude-Konto an. Zeigt die Seite danach einen Code, kopiere ihn, füge ihn im Terminal ein und drücke Enter."
+    },
+    {
+      "title": "Adresse und Zugangscode in die App eintragen",
+      "text": "Am Ende zeigt das Skript zwei Zeilen an: „Adresse“ und „Zugangscode“. Trage beides in der App unter Einstellungen → KI → Eigener Server ein, genau so wie angezeigt.\n\nTippe dann auf „Verbindung prüfen“. Steht dort „Verbindung steht“, bist du fertig."
+    },
+    {
+      "title": "Wenn etwas nicht klappt",
+      "text": "• Starte den Befehl aus Schritt 5 einfach noch einmal. Er macht nichts kaputt, behält deinen Zugangscode und sagt dir, was noch fehlt.\n• „Domain zeigt noch nirgendwohin“: Prüfe Schritt 3 und warte ein paar Minuten.\n• „Zugangscode falsch“: Achte auf Bindestriche und Leerzeichen. Der Befehl aus Schritt 5 zeigt den Code noch einmal an.\n• „Kontingent aufgebraucht“: Dein Claude-Abo macht gerade Pause. Versuche es später noch einmal."
+    },
+    {
+      "title": "Gut zu wissen",
+      "text": "• Standardmäßig nutzt dein Server Claude Sonnet (Denktiefe Medium). Mit „Verbindung prüfen“ siehst du das aktive Server-Modell. Du kannst direkt in der App unter „Modell“ ein anderes Modell auswählen oder den Standard auf dem Server in /opt/digitize/.env über DIGITIZE_MODEL und DIGITIZE_EFFORT festlegen.\n• Gib den Zugangscode nicht weiter. Wer ihn hat, nutzt dein Claude-Abo. Das Abo ist nur für dich selbst gedacht.\n• Dein Server speichert die Briefe nicht. Er schickt die Bilder zum Lesen an Claude, also an die Firma Anthropic.\n• Die fertigen PDFs gehen direkt vom Handy in deine Ablage, nicht über den Server."
+    }
+  ]
+}

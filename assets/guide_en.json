@@ -1,0 +1,46 @@
+{
+  "intro": "You need about 30 minutes and a computer. You do not have to understand the commands, just copy and paste them.",
+  "alternative": "Too much effort? It also works without a server: in the settings, choose Claude, Gemini or OpenAI under AI and enter an API key from there. You are then billed by usage.",
+  "steps": [
+    {
+      "title": "What you need",
+      "text": "• A Claude account with a subscription (Pro or Max). It reads your letters.\n• A small Linux server that is always on. Usually costs a few euros a month.\n• Your own domain, e.g. example.com. Usually costs 5 to 15 euros a year."
+    },
+    {
+      "title": "Rent a server",
+      "text": "Rent a \"cloud server\" or \"VPS\" from a provider such as Hetzner, Netcup or IONOS. The smallest size with 2 GB of memory is enough.\n\nChoose Ubuntu 24.04 as the operating system. Set a password or have one sent to you.\n\nThen note down the IP address of the server. It looks like this: 203.0.113.25"
+    },
+    {
+      "title": "Point the domain to the server",
+      "text": "Sign in where you bought your domain and open the DNS settings. Create a new record:\n\n• Type: A\n• Name: ai\n• Value: the IP address of your server\n\nYour address is then ai.example.com, with your own domain. It takes a few minutes, rarely up to a day, until the record works everywhere."
+    },
+    {
+      "title": "Connect to the server",
+      "text": "On your computer, open \"Terminal\" (Mac, Linux) or \"PowerShell\" (Windows). Enter this command with the IP address of your server and press Enter:",
+      "code": "ssh root@203.0.113.25",
+      "after": "When asked \"Are you sure …?\", type yes. Then enter the password of the server. You will not see anything while typing, that is normal."
+    },
+    {
+      "title": "Start the setup",
+      "text": "Tap copy here and send the command to your computer, e.g. as an email to yourself. It is very long because it contains the whole setup.",
+      "code": "{command}",
+      "after": "Copy all of it there, paste it into the window from step 4 and press Enter.\n\nThe script asks for your domain. Enter the address from step 3, e.g. ai.example.com. It installs everything else by itself."
+    },
+    {
+      "title": "Sign in to Claude",
+      "text": "After a short while a long link appears. Open it in your browser and sign in with your Claude account. If the page then shows a code, copy it, paste it into the terminal and press Enter."
+    },
+    {
+      "title": "Enter address and access code in the app",
+      "text": "At the end the script shows two lines: \"Address\" and \"Access code\". Enter both in the app under Settings → AI → Own server, exactly as shown.\n\nThen tap \"Check connection\". If it says \"Connected\", you are done."
+    },
+    {
+      "title": "If something does not work",
+      "text": "• Simply run the command from step 5 again. It does not break anything, keeps your access code and tells you what is still missing.\n• \"Domain does not point anywhere\": check step 3 and wait a few minutes.\n• \"Wrong access code\": mind hyphens and spaces. The command from step 5 shows the code again.\n• \"Quota used up\": your Claude subscription is taking a break. Try again later."
+    },
+    {
+      "title": "Good to know",
+      "text": "• By default your server uses Claude Sonnet (effort medium). \"Check connection\" shows the active server model. You can choose another model in the app under \"Model\", or set the default on the server in /opt/digitize/.env with DIGITIZE_MODEL and DIGITIZE_EFFORT.\n• Do not share the access code. Whoever has it uses your Claude subscription. The subscription is meant for you alone.\n• Your server does not store the letters. It sends the images to Claude to be read, so to the company Anthropic.\n• The finished PDFs go straight from the phone to your Drive, not through the server."
+    }
+  ]
+}

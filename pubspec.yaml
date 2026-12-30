@@ -1,0 +1,49 @@
+name: digitize
+description: "Scan letters, AI sorts, names and files them in Google Drive"
+publish_to: 'none'
+
+version: 1.2.0+8
+
+environment:
+  sdk: ^3.14.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  material_ui: ^1.1.0
+
+  cupertino_icons: ^1.0.8
+  camera: ^0.12.2
+  google_sign_in: ^7.2.0
+  google_sign_in_platform_interface: ^3.1.0
+  googleapis: ^19.0.0
+  http: ^1.7.0
+  pdf: ^3.14.0
+  pdfrx: ^3.9.1
+  file_picker: ^13.6.3
+  flutter_secure_storage: ^11.2.0
+  opencv_dart: ^2.3.3
+  path_provider: ^2.1.7
+  path: ^1.9.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+  integration_test:
+    sdk: flutter
+
+flutter:
+
+  uses-material-design: true
+  assets:
+    - assets/guide_en.json
+    - assets/guide_de.json
+    - assets/server_command.txt
+
+hooks:
+  user_defines:
+    dartcv4:
+      include_modules: [imgcodecs, imgproc]
+      exclude_modules: [videoio, video, dnn, highgui, calib3d, features2d, ml, objdetect, photo, stitching]

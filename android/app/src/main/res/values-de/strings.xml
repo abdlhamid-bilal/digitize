@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_work">Läuft gerade</string>
+    <string name="channel_results">Ergebnisse und Rückfragen</string>
+    <string name="filing">Dokument wird abgelegt</string>
+</resources>

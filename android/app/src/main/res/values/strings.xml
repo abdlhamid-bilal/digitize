@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="channel_work">In progress</string>
+    <string name="channel_results">Results and questions</string>
+    <string name="filing">Filing document</string>
+</resources>
